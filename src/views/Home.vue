@@ -1,40 +1,25 @@
 <template>
   <div>
     <!-- Hero Section -->
-    <section class="bg-gradient-to-br from-bio-green-50 to-bio-blue-50 py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-              Plant-Based
-              <span class="text-bio-green-600">Wellness</span>
-              Solutions
-            </h1>
-            <p class="text-xl text-gray-600 mb-8 leading-relaxed">
-              Discover the power of nature with GlobalHealth Bio Tech's premium plant-based ointments and skincare products. 
-              Formulated with care for your joints, muscles, and overall well-being.
-            </p>
-            <div class="flex flex-col sm:flex-row gap-4">
-              <router-link to="/products" class="btn-primary text-lg px-8 py-3">
-                Explore Products
-              </router-link>
-              <router-link to="/about" class="btn-outline text-lg px-8 py-3">
-                Learn More
-              </router-link>
-            </div>
-          </div>
-          <div class="relative">
-            <div class="bg-gradient-to-br from-bio-green-400 to-bio-green-600 rounded-2xl p-8 text-white">
-              <div class="text-center">
-                <div class="w-24 h-24 bg-white bg-opacity-20 rounded-full mx-auto mb-4 flex items-center justify-center">
-                  <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd" />
-                  </svg>
-                </div>
-                <h3 class="text-2xl font-bold mb-2">100% Natural</h3>
-                <p class="text-bio-green-100">Plant-based ingredients for your health and wellness</p>
-              </div>
-            </div>
+    <section class="bg-gradient-to-br from-bio-green-50 to-bio-blue-50 py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="max-w-4xl mx-auto">
+          <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-8 leading-tight">
+            Plant-Based
+            <span class="text-bio-green-600 block">Wellness</span>
+            <span class="block">Solutions</span>
+          </h1>
+          <p class="text-xl md:text-2xl text-gray-600 mb-12 leading-relaxed max-w-3xl mx-auto">
+            Discover the power of nature with GlobalHealth Bio Tech's premium plant-based ointments and skincare products. 
+            Formulated with care for your joints, muscles, and overall well-being.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-6 justify-center">
+            <router-link to="/products" class="btn-primary text-lg px-10 py-4">
+              Explore Products
+            </router-link>
+            <router-link to="/about" class="btn-outline text-lg px-10 py-4">
+              Learn More
+            </router-link>
           </div>
         </div>
       </div>
