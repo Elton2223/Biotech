@@ -1,6 +1,7 @@
 {
   "name": "globalhealth-biotech",
   "version": "1.0.0",
+  "type": "module",
   "description": "GlobalHealth Bio Tech - Plant-based ointments and skincare products",
   "scripts": {
     "dev": "vite",
